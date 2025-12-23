@@ -2,6 +2,8 @@
 
 A simple and responsive frontend for the **URL Shortener** application.  
 This client allows users to shorten long URLs and access/manage their generated short links through a clean UI.
+> Part of the **URL Shortener** project  
+> 👉 Main repository: [Link](https://github.com/Yashaswini058/url-shortener.git)
 
 ---
 
